@@ -1,0 +1,6 @@
+{
+  "name": "Orbit",
+  "description": "Real-time private and group messaging with voice notes, WebRTC voice and video calls, stories, channels, spaces, and admin controls.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

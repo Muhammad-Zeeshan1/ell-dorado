@@ -1,0 +1,26 @@
+{
+  "id": "/",
+  "name": "Orbit — Real-Time Messaging & Calls",
+  "short_name": "Orbit",
+  "description": "Private and group messaging with voice notes, WebRTC voice and video calls, stories, and channels.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#ea580c",
+  "background_color": "#0c1016",
+  "icons": [
+    {
+      "src": "/assets/aistudio/logo_1cf15477.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/aistudio/logo_1cf15477.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
